@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "start": "npm run start",
+  "port": 4173,
+  "install": [
+    {
+      "name": "Install dependencies",
+      "check": "test -d node_modules/astro",
+      "run": "npm install"
+    }
+  ],
+  "build": [
+    {
+      "name": "Build Astro site",
+      "run": "npm run build"
+    }
+  ]
+}
